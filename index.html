@@ -738,7 +738,7 @@
     <section id="hero">
         <div class="hero-top-row reveal">
             <div class="status-chip"><span class="status-dot"></span>Open to new opportunities</div>
-            <div class="clock" id="liveClock">KOCHI, IN — —:—:—</div>
+            <div class="clock" id="liveClock">MUSCAT, OM — —:—:—</div>
         </div>
 
         <div class="hero-grid">
@@ -861,8 +861,8 @@
             </div>
             <div class="spec-panel reveal">
                 <div class="spec-panel-head">Profile spec sheet</div>
-                <div class="spec-row"><span class="k">LOCATION</span><span class="v">Kerala, India</span></div>
-                <div class="spec-row"><span class="k">CURRENT ROLE</span><span class="v">AI/ML Engineer, NGXP Technologies</span></div>
+                <div class="spec-row"><span class="k">LOCATION</span><span class="v">Muscat, Oman</span></div>
+                <div class="spec-row"><span class="k">CURRENT ROLE</span><span class="v">AI/ML Engineer, Al Tasnim Enterprises LLC</span></div>
                 <div class="spec-row"><span class="k">STATUS</span><span class="v avail">Available</span></div>
                 <div class="spec-row"><span class="k">EMAIL</span><span class="v">abhayanil77@gmail.com</span></div>
                 <div class="spec-row"><span class="k">PHONE</span><span class="v">+91 81390 82885</span></div>
@@ -881,16 +881,29 @@
         <div class="ledger">
 
             <div class="ledger-item reveal">
-                <div class="ledger-period">JUN 2026<br>— PRESENT<br><span class="current">● current</span></div>
+                <div class="ledger-period">JUL 2026<br>— PRESENT<br><span class="current">● current</span></div>
+                <div>
+                    <div class="ledger-role">AI/ML Engineer</div>
+                    <div class="ledger-company">Al Tasnim Enterprises LLC</div>
+                    <div class="ledger-loc">Muscat, Oman — On-site · Full-time</div>
+                    <ul class="ledger-bullets">
+                        <li>Business analysis across divisions and functions: working with teams across the organization to understand their processes, data and reporting — assessed 600+ processes and shortlisted 100+ process cycles for AI and automation rollout, defining scope and ROI for each.</li>
+                        <li>Building agentic RPA tools: custom LLM agents with a plugin on the open-source Cua computer-use framework, automating repetitive work across departments while cutting the per-bot licensing cost of tools like UiPath.</li>
+                        <li>Building agentic AI applications: MCP tool servers that expose ERP and CRM functions to agents behind an LLM gateway (model routing, fallback, cost control), with human-in-the-loop approvals for high-risk actions.</li>
+                        <li>Building computer vision projects for operational use cases across the organization.</li>
+                        <li>Defining AI evals and LangSmith tracing to verify agent accuracy and catch hallucinated tool calls before rollout.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="ledger-item reveal">
+                <div class="ledger-period">JUN 2026<br>— NOV 2026</div>
                 <div>
                     <div class="ledger-role">AI/ML Engineer</div>
                     <div class="ledger-company">NGXP Technologies</div>
-                    <div class="ledger-loc">Kochi, Kerala, India — On-site · Full-time</div>
+                    <div class="ledger-loc">Kochi, Kerala, India · Full-time</div>
                     <ul class="ledger-bullets">
-                        <li>Leading AI and automation discovery for a large enterprise as AI business analyst: assessed 600+ processes and shortlisted 100+ process cycles for AI and automation rollout, defining scope and ROI for each.</li>
-                        <li>Designing an agentic RPA platform that pairs custom LLM agents with a plugin on the open-source Cua computer-use framework — automating repetitive work across departments while cutting the per-bot licensing cost of tools like UiPath.</li>
-                        <li>Architecting MCP tool servers that expose ERP and CRM functions to agents behind an LLM gateway (model routing, fallback, cost control), with human-in-the-loop approvals for high-risk actions. Platform onboarding is underway.</li>
-                        <li>Defining the AI evals and LangSmith tracing plan to verify agent accuracy and catch hallucinated tool calls before rollout.</li>
+                        <li>Onboarded through NGXP Technologies onto the Al Tasnim Enterprises engagement in Muscat, where the work above is delivered.</li>
                     </ul>
                 </div>
             </div>
@@ -1281,13 +1294,13 @@
     navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
     navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navMenu.classList.remove('open')));
 
-    // live clock — Asia/Kolkata (Kochi)
+    // live clock — Asia/Muscat (Muscat)
     const clockEl = document.getElementById('liveClock');
     function updateClock(){
         const now = new Date();
-        const opts = { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
+        const opts = { timeZone: 'Asia/Muscat', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
         const t = new Intl.DateTimeFormat('en-GB', opts).format(now);
-        clockEl.textContent = 'KOCHI, IN — ' + t + ' IST';
+        clockEl.textContent = 'MUSCAT, OM — ' + t + ' GST';
     }
     updateClock();
     setInterval(updateClock, 1000);
